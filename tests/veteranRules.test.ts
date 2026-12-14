@@ -173,6 +173,9 @@ describe('veteranRules', (): void => {
         `${prefix}:unit/yield/improvement/Veteran/Defence`,
       ]);
       rules.forEach((rule) => expect(rule.constructor).to.equal(UnitYield));
+      expect(rules.map((rule) => rule.priority().value())).to.eql(
+        previous.map((rule) => rule.priority().value())
+      );
     });
 
     it(`gives every unit the same yields as before under ${prefix}`, (): void => {
