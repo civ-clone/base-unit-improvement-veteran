@@ -1,6 +1,6 @@
 {
   "name": "@civ-clone/base-unit-improvement-veteran",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "The Veteran promotion: what a unit gains from Barracks or a win, and the rules that give it half as much again of its attack and defence.",
   "main": "UnitImprovements.js",
   "repository": "git@github.com:civ-clone/base-unit-improvement-veteran.git",
